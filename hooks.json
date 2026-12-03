@@ -1,0 +1,26 @@
+{
+  "auto-commit-lifecycle": {
+    "enabled": true,
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "node ./scripts/commit-hook.mjs PreInvocation",
+        "timeout": 15
+      }
+    ],
+    "PostInvocation": [
+      {
+        "type": "command",
+        "command": "node ./scripts/commit-hook.mjs PostInvocation",
+        "timeout": 60
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "node ./scripts/commit-hook.mjs Stop",
+        "timeout": 60
+      }
+    ]
+  }
+}

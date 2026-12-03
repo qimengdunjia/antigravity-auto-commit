@@ -1,0 +1,17 @@
+{
+  "name": "auto-commit",
+  "displayName": "自动提交",
+  "version": "1.0.0",
+  "description": "提供 /commit 斜杠命令：自动获取当前 Git 仓库的实际文件变更列表并注入对话上下文，在提示禁用工具的情况下由模型直接生成纯文本 commit message，并自动执行 git add -A 与 git commit。",
+  "author": {
+    "name": "qimengdunjia",
+    "url": "https://github.com/qimengdunjia"
+  },
+  "homepage": "https://github.com/qimengdunjia/antigravity-auto-commit",
+  "repository": "https://github.com/qimengdunjia/antigravity-auto-commit",
+  "suggestedPrompts": [
+    "/commit",
+    "/commit 使用中文生成 commit message",
+    "/commit 使用 Conventional Commits 风格"
+  ]
+}
